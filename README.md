@@ -1,5 +1,7 @@
 # Website Conversion Audit Tool
 
+![Project screenshot](screenshot.png)
+
 A small Node tool that checks a web page for the conversion and follow-up leaks I look for when auditing business websites.
 
 ## Checks
